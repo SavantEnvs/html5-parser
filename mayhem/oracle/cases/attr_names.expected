@@ -1,0 +1,4 @@
+root: html
+errors: 2
+<?xml version="1.0" encoding="UTF-8"?>
+<html><head/><body><div a___b="1" _bad="2" ok_x="3">t</div></body></html>

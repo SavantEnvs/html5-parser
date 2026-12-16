@@ -1,0 +1,4 @@
+root: html
+errors: 3
+<?xml version="1.0" encoding="UTF-8"?>
+<html><head/><body><p>&amp; &lt;&gt; © ∉ AB &amp;bogus; &amp;</p></body></html>

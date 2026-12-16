@@ -1,0 +1,4 @@
+root: html
+errors: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<html><circle r="1"/><p>escape</p></html>

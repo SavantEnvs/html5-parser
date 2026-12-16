@@ -1,0 +1,4 @@
+root: html
+errors: 2
+<?xml version="1.0" encoding="UTF-8"?>
+<html><head/><body><table><tbody><tr><td>a</td><td>b</td></tr></tbody></table><b><i>mis</i></b><i>nested</i></body></html>

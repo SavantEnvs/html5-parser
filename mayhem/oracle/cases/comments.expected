@@ -1,0 +1,7 @@
+root: html
+errors: 2
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- c -->
+<?pi x?>
+<!--[CDATA[y]]-->
+<html><head><template><li>t</li></template></head><body/></html>

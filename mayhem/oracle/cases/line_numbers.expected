@@ -1,0 +1,6 @@
+root: html
+errors: 2
+<?xml version="1.0" encoding="UTF-8"?>
+<html lnum="1"><head lnum="2">
+</head><body lnum="3">
+<p lnum="4"><span lnum="4"/></p></body></html>
